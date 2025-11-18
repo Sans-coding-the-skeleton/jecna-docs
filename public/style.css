@@ -1,0 +1,75 @@
+	html,body
+{
+	height:100%;
+	margin:0;
+	font-family:Arial, Helvetica, sans-serif
+}
+	#topbar
+{
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+	padding:8px 12px;
+	background:#222;
+	color:#fff
+}
+	#status.connected
+{
+	background:green;
+	color:#fff;
+	padding:6px 10px;
+	border-radius:4px
+}
+	#status.disconnected
+{
+	background:#8b0000;
+	color:#fff;
+	padding:6px 10px;
+	border-radius:4px
+}
+	main
+{
+	height:calc(100% - 44px);
+	display:flex
+}
+	#editor
+{
+	flex:1;
+	padding:18px;
+	border-right:1px solid #ddd;
+	outline:none;
+	white-space:pre-wrap
+}
+	#other-cursors
+{
+	position:relative;
+	flex:0 0 300px;
+	padding:12px
+}
+.user-row
+{
+	display:flex;
+	align-items:center;
+	margin-bottom:6px
+}
+.color-dot
+{
+	width:12px;
+	height:12px;
+	border-radius:50%;
+	display:inline-block;
+	margin-right:8px
+}
+.cursor-mark
+{
+	position:absolute;
+	width:2px;
+	background:transparent
+}
+.selection-highlight
+{
+	position:absolute;
+	opacity:0.25;
+	pointer-events:none
+}
+
